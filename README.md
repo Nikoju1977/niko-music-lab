@@ -113,3 +113,11 @@ Report a reproducible browser audio or export issue with steps and browser versi
 ## Licence & auteur / License & author
 
 **© 2026 Studio Niko Design — [Nikoju1977](https://github.com/Nikoju1977).** Original contributions are subject to the existing [copyright notice](LICENSE.md), all rights reserved; public source access does not constitute an open-source license. Third-party components retain their own licenses. No license changes are made by this README.
+
+## Contrôle qualité initial — 2 décembre 2026
+
+`node --test tests/static-quality.cjs` (Node.js 22, sans paquet supplémentaire).
+
+Contrôle statique des scripts, commandes de lecture, mixage, sauvegarde et export. Aucune preuve de qualité musicale ou de lecture audio réelle.
+
+Les résultats doivent être consultés sur GitHub Actions pour la révision concernée. Aucune licence existante modifiée.
